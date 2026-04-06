@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order System Login</title>
+</head>
+<body>
+  <main>
+    <h1>Order System</h1>
+    {% if error_message %}
+      <div id="error-message">{{ error_message }}</div>
+    {% endif %}
+    <form method="post">
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password">
+      <button id="login-button" type="submit">Login</button>
+    </form>
+  </main>
+</body>
+</html>

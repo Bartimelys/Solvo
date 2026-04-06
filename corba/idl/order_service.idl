@@ -1,0 +1,5 @@
+module Orders {
+  interface OrderProcessor {
+    void prepareOrder(in long orderId);
+  };
+};
